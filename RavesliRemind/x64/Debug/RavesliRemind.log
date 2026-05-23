@@ -1,0 +1,69 @@
+﻿  Scanning sources for module dependencies...
+  BybitLimitOrder.h
+  Compiling...
+  BybitLimitOrder.h
+  Warning, overriding WinCrypt defines
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267: 'argument': conversion from 'size_t' to '_Ty', possible loss of data
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267:         with
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267:         [
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267:             _Ty=int
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267:         ]
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(35,56): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  RavesliRemind.cpp
+  Warning, overriding WinCrypt defines
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267: 'argument': conversion from 'size_t' to '_Ty', possible loss of data
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267:         with
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267:         [
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267:             _Ty=int
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(24,57): warning C4267:         ]
+  (compiling source file 'RavesliRemind.cpp')
+  
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\BybitLimitOrder.h(35,56): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'RavesliRemind.cpp')
+  
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(59,26): warning C4566: character represented by universal-character-name '\u0412' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(59,26): warning C4566: character represented by universal-character-name '\u0410' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(59,26): warning C4566: character represented by universal-character-name '\u0428' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(60,29): warning C4566: character represented by universal-character-name '\u0412' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(60,29): warning C4566: character represented by universal-character-name '\u0410' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(60,29): warning C4566: character represented by universal-character-name '\u0428' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u041E' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u0442' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u043F' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u0440' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u0430' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u0432' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u043A' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u043B' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u0438' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u043C' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u043D' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u043E' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u0433' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u0434' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(68,18): warning C4566: character represented by universal-character-name '\u0435' cannot be represented in the current code page (1252)
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(74,19): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(78,18): warning C4244: 'initializing': conversion from 'float' to 'size_t', possible loss of data
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244: 'initializing': conversion from 'float' to '_Ty1', possible loss of data
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         with
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:             _Ty1=const int
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16): warning C4244:         ]
+  (compiling source file 'RavesliRemind.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(274,16):
+      the template instantiation context (the oldest one first) is
+          C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(76,33):
+          see reference to class template instantiation 'MyCls2<MyClass>' being compiled
+          C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(27,10):
+          while compiling class template member function 'void MyCls2<MyClass>::sendPacket(void)'
+              C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(77,21):
+              see the first reference to 'MyCls2<MyClass>::sendPacket' in 'main'
+          C:\Users\snips\source\repos\RavesliRemind\RavesliRemind\RavesliRemind.cpp(39,30):
+          see reference to function template instantiation 'std::pair<const int,std::string>::pair<float&,std::string&,0>(_Other1,_Other2) noexcept(false)' being compiled
+          with
+          [
+              _Other1=float &,
+              _Other2=std::string &
+          ]
+  
+  RavesliRemind.vcxproj -> C:\Users\snips\source\repos\RavesliRemind\x64\Debug\RavesliRemind.exe

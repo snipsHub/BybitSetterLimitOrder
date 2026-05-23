@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\BybitLimitOrder.h.obj",
+            "outputs": [
+                "C:\\Users\\snips\\source\\repos\\RavesliRemind\\RavesliRemind\\x64\\Debug\\vc143.pdb",
+                "x64\\Debug\\",
+                "C:\\Users\\snips\\source\\repos\\RavesliRemind\\RavesliRemind\\x64\\Debug\\BybitLimitOrder.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "BybitLimitOrder.h",
+                    "source-path": "c:\\users\\snips\\source\\repos\\ravesliremind\\ravesliremind\\bybitlimitorder.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
